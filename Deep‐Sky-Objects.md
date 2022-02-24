@@ -1,6 +1,6 @@
 # Overview
 
-For each deep-sky object we need:
+For each deep‐sky object we need:
 - An internal identifier
 - The J2000 position
 - The size. For galaxies, this means major and minor axes and the position angle of the major axis. For other objects, it means simply diameter.
@@ -76,7 +76,6 @@ The objects.csv is a CSV file containing these fields:
 - The position angle of the major axis (PA) in decimal degrees. This is only currently used for galaxies, and can be safely set to 0 for other types of objects.
 
 - The type. This is a code for the object type. 
-
 
   - OC: Open Cluster
   - GC: Globular CLuster
