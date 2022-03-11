@@ -1,0 +1,1 @@
+We include tables of the Messier, Caldwell, and Urban Observing Program objects. There are several reasons for this.
