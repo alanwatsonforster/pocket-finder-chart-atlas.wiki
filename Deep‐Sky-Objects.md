@@ -25,7 +25,11 @@ The objects-raw.csv is a CSV file containing:
 
   - PSA: Sinnott’s “Pocket Sky Atlas”. This is mainly used for names.
 
-  - DSC:TMO: O’Meara’s “Deep-Sky Companions: The Messier Objects”. This is used for sizes of a few objects.
+  - DSC:TMO: O’Meara’s “Deep-Sky Companions: The Messier Objects”. This is used for sizes of most objects.
+
+  - DSC:TCO: O’Meara’s “Deep-Sky Companions: The Caldwell Objects”. This is used for sizes of most objects.
+
+  - AL:UOP: The Astronomy League’s [Urban Observing Program pages](https://www.astroleague.org/al/obsclubs/urban/urban.html).
 
 - The J2000 right ascension (alpha) and declination (delta) in decimal degrees.
 
