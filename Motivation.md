@@ -21,7 +21,7 @@ In addition, all of these charts are erect, with north up and east to the left. 
 
 Furthermore, all of these atlases are confused in crowded regions, such as M42/M43. Even if the scale is adequate (and the close-up charts of the Pocket Sky Atlas and Sky Atlas 2000.0 here have generous scales of 36 mm/deg and 20 mm/deg), the large size of dots representing the bright stars covers many smaller details.
 
-O’Meara gives finding charts and images of all of the Messier and Caldwell objects, but me experience is that they are of little help to me. I think he sees so much deeper than I do, because of his acute vision, his experience in using it, his dark skies, and his larger telescope, and the additional depth makes his view almost incomparable to my view.
+O’Meara gives finding charts and images of all of the Messier and Caldwell objects, but my experience is that they are of little help to me. I think he sees so much deeper than I do, because of his acute vision, his experience in using it, his dark skies, and his larger telescope, and the additional depth makes his view almost incomparable to my view.
 
 So, I’ve made this atlas as a complement to the Pocket Sky Atlas. In some ways, it bears the same relation to the Pocket Sky Atlas as the large-scale charts in the Observer’s Sky Atlas bear to the small-scale maps. In producing these, I’ve kept these considerations in mind:
 
